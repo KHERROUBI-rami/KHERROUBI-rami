@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect y="2" width="4" height="1" fill="#000000" fill-opacity="0.32" />
+    </pattern>
+    <linearGradient id="rowSweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glowC" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Courier New', monospace; }
+    @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulseCore { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+    .cur { animation: blinkCur 1s steps(1, end) infinite; }
+    .core { animation: pulseCore 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Canvas & Frame -->
+  <rect width="900" height="250" fill="#05060a" />
+  <rect x="6" y="6" width="888" height="238" fill="none" stroke="#18202c" stroke-width="1" />
+  <path d="M 6 24 L 6 6 L 24 6" fill="none" stroke="#ff1744" stroke-width="2" />
+  <path d="M 876 244 L 894 244 L 894 226" fill="none" stroke="#00f0ff" stroke-width="2" />
+
+  <!-- LEFT PANE: Hexagonal NAVI Radar Core -->
+  <g>
+    <polygon points="142,46 208,84 208,160 142,198 76,160 76,84" fill="#080b12" stroke="#1f2a3a" stroke-width="1.4" />
+    <polygon points="142,60 196,91 196,153 142,184 88,153 88,91" fill="none" stroke="#ff1744" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="6 4" />
+
+    <circle cx="142" cy="122" r="56" fill="none" stroke="#00f0ff" stroke-width="1.5" stroke-dasharray="16 10 4 10" filter="url(#glowC)">
+      <animateTransform attributeName="transform" type="rotate" from="0 142 122" to="360 142 122" dur="16s" repeatCount="indefinite" />
+    </circle>
+
+    <circle cx="142" cy="122" r="44" fill="none" stroke="#ff1744" stroke-width="2" stroke-dasharray="54 222" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="360 142 122" to="0 142 122" dur="7s" repeatCount="indefinite" />
+    </circle>
+
+    <line x1="142" y1="34" x2="142" y2="52" stroke="#00f0ff" stroke-width="1" opacity="0.6" />
+    <line x1="142" y1="192" x2="142" y2="210" stroke="#00f0ff" stroke-width="1" opacity="0.6" />
+    <line x1="56" y1="122" x2="78" y2="122" stroke="#ff1744" stroke-width="1" opacity="0.6" />
+    <line x1="206" y1="122" x2="228" y2="122" stroke="#ff1744" stroke-width="1" opacity="0.6" />
+
+    <text x="142" y="122" font-size="24" font-weight="800" fill="#f1f5f9" text-anchor="middle" letter-spacing="2" class="core">RK</text>
+    <text x="142" y="140" font-size="9.5" fill="#00f0ff" text-anchor="middle" letter-spacing="1.5">0x4B52</text>
+
+    <text x="142" y="28" font-size="9.5" fill="#64748b" text-anchor="middle" letter-spacing="2">NAVI // SYS_CORE</text>
+    <text x="142" y="226" font-size="10" fill="#00ff9c" text-anchor="middle" letter-spacing="1.5">LINK: STABLE</text>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="274" y1="22" x2="274" y2="228" stroke="#18202c" stroke-width="1" />
+  <rect x="272" y="42" width="4" height="18" fill="#ff1744" />
+  <rect x="272" y="190" width="4" height="18" fill="#00f0ff" />
+
+  <!-- RIGHT PANE: /proc/kherroubi.sys -->
+  <text x="298" y="34" font-size="12" font-weight="700" fill="#ff1744">root@wired<tspan fill="#64748b">:~#</tspan> <tspan fill="#e2e8f0">cat /proc/kherroubi.sys</tspan></text>
+  <line x1="298" y1="44" x2="872" y2="44" stroke="#1a2332" stroke-width="1" />
+
+  <rect x="294" y="50" width="582" height="22" fill="url(#rowSweep)">
+    <animate attributeName="y" values="50;214" dur="5.2s" repeatCount="indefinite" />
+  </rect>
+
+  <g font-size="11.8">
+    <text x="298" y="68"><tspan fill="#00f0ff" font-weight="700">TARGET     ::</tspan> <tspan fill="#f1f5f9">Rami Kherroubi // KHERROUBI-rami</tspan></text>
+    <text x="298" y="92"><tspan fill="#00f0ff" font-weight="700">INSTITUTE  ::</tspan> <tspan fill="#cbd5e1">NHSAST — 2CS Autonomous &amp; Embedded Systems</tspan></text>
+    <text x="298" y="116"><tspan fill="#00f0ff" font-weight="700">LOCATION   ::</tspan> <tspan fill="#cbd5e1">Sidi Abdellah, Algiers, DZ</tspan></text>
+    <text x="298" y="140"><tspan fill="#00f0ff" font-weight="700">INTERN     ::</tspan> <tspan fill="#cbd5e1">ASAL (Mar 2026) · CDS/ASAL Oran (Sep 2026)</tspan></text>
+    <text x="298" y="164"><tspan fill="#00f0ff" font-weight="700">HONOR      ::</tspan> <tspan fill="#f1f5f9">1st Place, Space Fundamentals &amp; Signal Analysis</tspan></text>
+    <text x="298" y="188"><tspan fill="#00f0ff" font-weight="700">AFFIL      ::</tspan> <tspan fill="#cbd5e1">Student Affiliate — Royal Aeronautical Society (UK)</tspan></text>
+    <text x="298" y="212"><tspan fill="#00f0ff" font-weight="700">LANGS      ::</tspan> <tspan fill="#94a3b8">AR [native] | EN [int-adv] | FR [int]</tspan></text>
+    <text x="298" y="234"><tspan fill="#ff1744" font-weight="700">STATUS     ::</tspan> <tspan fill="#00ff9c">LOW_LEVEL_SYSTEMS &amp; SPACEBORNE_EDGE_AI</tspan><tspan class="cur" fill="#00ff9c"> █</tspan></text>
+  </g>
+
+  <rect width="900" height="250" fill="url(#scan)" />
+</svg>

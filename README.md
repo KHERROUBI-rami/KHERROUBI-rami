@@ -1,137 +1,146 @@
-<!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2f3c,100:0d1117&height=175&section=header&text=Rami%20Kherroubi&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%26%20Edge%20AI%20Engineer%20(Student)%20%E2%80%A2%20NHSAST%20%E2%80%A2%202x%20ASAL%20Intern&descAlignY=62&descSize=15&descColor=22d3ee" alt="Rami Kherroubi Header" />
+  <img src="./assets/wired-banner.svg" alt="RAMI // KHERROUBI — LAYER:07" width="100%" />
 </p>
 
-<!-- Typing Subtitle -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=ARM64+Embedded+Linux+%26+Character+Device+Drivers;Zero-Python+C11+ONNX+Runtime+%26+Static+INT8+(QDQ);SWaP-C+Edge+AI+for+Spaceborne+Remote+Sensing;FreeRTOS+Flight+Control+%26+RP2350+Zero-Trust+Security" alt="Engineering Focus" />
-</p>
-
-<!-- Quick Links -->
 <p align="center">
   <a href="https://kherroubi-rami.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-kherroubi--rami.github.io-0d1117?style=flat-square&logo=githubpages&logoColor=22d3ee&labelColor=161b22" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-05060a?style=flat-square&labelColor=ff1744&color=05060a" alt="Portfolio" />
+  </a>
+  <a href="https://kherroubi-rami.github.io/Rami_Kherroubi_CV.pdf">
+    <img src="https://img.shields.io/badge/CV.PDF-05060a?style=flat-square&labelColor=00f0ff&color=05060a" alt="CV PDF" />
   </a>
   <a href="https://linkedin.com/in/rami-kherroubi-6a76a23b6">
-    <img src="https://img.shields.io/badge/LinkedIn-rami--kherroubi-0a66c2?style=flat-square&labelColor=161b22" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-05060a?style=flat-square&labelColor=1e293b&color=05060a" alt="LinkedIn" />
   </a>
   <a href="mailto:hanrikherroubi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hanrikherroubi%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=22d3ee&labelColor=161b22" alt="Email" />
+    <img src="https://img.shields.io/badge/MAIL-05060a?style=flat-square&labelColor=1e293b&color=05060a" alt="Email" />
   </a>
 </p>
 
----
-
-### About Me
-
-Autonomous & Embedded Systems Engineering student (**2CS**) at **NHSAST** (Sidi Abdellah, Algiers), building deterministic low-level systems from kernel drivers to quantized neural runtimes for aerospace and robotics.
-
-* Two-time intern at the **Algerian Space Agency (ASAL)** & **Satellite Development Center (CDS)** — remote sensing pipelines & SWaP-C optimization
-* **1st Place Winner**, Competition in Space Fundamentals and Signal Analysis (2025)
-* **Student Affiliate Member**, Royal Aeronautical Society (RAeS), UK
-* **Languages:** Arabic (Native) · English (Intermediate–Advanced) · French (Intermediate)
-
----
-
-### Experience
-
-* **Spaceborne Edge AI & Remote Sensing Intern** — Satellite Development Center (CDS) / ASAL, Oran *(Sep 2026)*
-  * Built a remote sensing image processing pipeline (registration, change detection, multi-temporal analysis) optimized for spaceborne SWaP-C constraints.
-* **Embedded AI & Remote Sensing Intern** — Algerian Space Agency (ASAL), Algiers *(Mar 2026)*
-  * Selected after winning 1st place in space fundamentals and signal analysis; trained in deep learning, transfer learning, and orbital Edge AI.
-
----
-
-### Selected Engineering Projects
-
-| Project | Stack | Highlights / Verified Metrics |
-| :--- | :--- | :--- |
-| **[embedded-linux-qemu-onnx](https://github.com/KHERROUBI-rami/embedded-linux-qemu-onnx)** *(ARC26-P037)* | `ARM64` `Linux 6.6.0` `C11` `ONNX` | Custom stack (no Yocto/Buildroot), BusyBox 1.36.1, Dropbear 2024.85, `/dev/tile` & `/dev/frame` char drivers, `~92.2 MiB` ext4 rootfs, `36 MB` idle RAM. Zero-Python `71 KB` C11 CLI: **96.74%** EuroSAT INT8 Top-1 (`1,471 ms` QEMU TCG) & **94.20%** F1 vs FP32 YOLOv8n (`3,905 ms` QEMU TCG). |
-| **[remote-sensing](https://github.com/KHERROUBI-rami/remote-sensing)** | `PyTorch` `ONNX INT8` `Sentinel-2` | 6-band MobileNetV3-Large (`B2,B3,B4,B8,B11,B12`, 3.25M params, opset 17). Static INT8 (QDQ): **3.57 MiB**, **1.40 ms** median CPU latency (**3.8×** speedup), **96.74%** accuracy (vs FP32 `12.40 MB`, `97.74%`, `5.31 ms`). |
-| **Tri-Tiltrotor VTOL UAV** *(Private Capstone)* | `STM32` `FreeRTOS` `C` `JSBSim` | Decoupled **250 Hz** flight controller, Butterworth gyro LPF, `0°–90°` stall-protected conversion corridor, rear lift shutdown. Native `libvtol.so` coupled to 6-DOF JSBSim + 3D PyVista visualization. |
-| **[rp2350-bidirectional-zerotrust](https://github.com/KHERROUBI-rami/rp2350-bidirectional-zerotrust)** | `RP2350` `C` `HMAC-SHA256` `Python` | Hardware TRNG (`pico_rand`), monotonic anti-replay counters (`SEQ`/`CMD_SEQ`), `ct_memcmp`, NiceGUI attack-simulation dashboard. Hardware `pico_sha256`: **~29.4 µs** vs **~127.9 µs** SW (**~4.3×** speedup). |
-| **AI Tree Competition (Track B)** | `MobileNetV3` `ConvNeXt KD` `RPi 4` | Selective Static INT8 (FP32 SE gates), `8.73 MB`. **95.20% Macro F1** on Raspberry Pi 4 ARM64 (`151.81 ms` mean); `7.00 ms` median / `91.83%` stacked-corruption F1 on Ryzen 7 PRO 5850U. |
-| **[pico-voice-chatbot](https://github.com/KHERROUBI-rami/pico-voice-chatbot)** | `RP2350` `C++` `TFLite Micro` `UDP` | On-device DS-CNN voice assistant with real-time audio DSP (Butterworth LPF, FFT, MFCC) and custom UDP streaming stack. |
-| **[LINE-FOLLOWER-ROBOT](https://github.com/KHERROUBI-rami/LINE-FOLLOWER-ROBOT)** | `ESP32` `FreeRTOS` `C` `PCB` | Custom PCB & deterministic FreeRTOS sensor-fusion firmware built for the FAST Competition *(Feb 2026)*. |
-| **[vending-machine](https://github.com/KHERROUBI-rami/vending-machine)** | `Arduino` `C++` `MFRC522` `EEPROM` | Non-blocking (`millis()`) RFID prepaid service controller with EEPROM persistence and C++ PC hardware-mocking test suite. |
-
-> *Note: `embedded-linux-qemu-onnx` timings were measured across 10 sequential runs in QEMU AArch64 (1 vCPU TCG, 907 MB visible RAM, Dec 15, 2026) — emulated benchmarks, not physical silicon.*
-
----
-
-### Tech Stack & Tools
-
-**Languages**
-<p align="left">
-  <img src="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/Embedded%20C-161b22?style=flat-square&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/ARM%20Assembly-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/x86%20Assembly-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/MATLAB-161b22?style=flat-square" />
-</p>
-
-**Embedded Systems & OS**
-<p align="left">
-  <img src="https://img.shields.io/badge/Embedded%20Linux-161b22?style=flat-square&logo=linux&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/Kernel%20Drivers-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/ARM64-161b22?style=flat-square&logo=arm&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/QEMU-161b22?style=flat-square&logo=qemu&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/FreeRTOS-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/BusyBox%20%26%20Dropbear-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/STM32-161b22?style=flat-square&logo=stmicroelectronics&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/ESP32-161b22?style=flat-square&logo=espressif&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/RP2350%20%2F%20RPi%204-161b22?style=flat-square&logo=raspberrypi&logoColor=22d3ee" />
-</p>
-
-**Edge AI, Simulation & Signal Processing**
-<p align="left">
-  <img src="https://img.shields.io/badge/ONNX%20Runtime-161b22?style=flat-square&logo=onnx&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/Static%20INT8%20(QDQ)-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/TFLite%20Micro%20%2F%20TinyML-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/JSBSim%206--DOF%20SIL-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Audio%20DSP%20(FFT%2C%20MFCC)-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Remote%20Sensing-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/SWaP--C-161b22?style=flat-square" />
-</p>
-
-**Security & Hardware Tools**
-<p align="left">
-  <img src="https://img.shields.io/badge/HMAC--SHA256-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hardware%20TRNG-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Altium%20Designer-161b22?style=flat-square&logo=altiumdesigner&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/EasyEDA-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/CMake-161b22?style=flat-square&logo=cmake&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/GDB-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=22d3ee" />
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=22d3ee" />
+<p align="center">
+  <img src="./assets/node-telemetry.svg" alt="NAVI System Telemetry" width="100%" />
 </p>
 
 ---
 
-### Certifications & Recognition
+### `01 // dmesg | grep -i experience`
 
-* **Advanced AI for Space Applications** — Algerian Space Agency (ASAL), *Apr 2026*
-* **GitHub Foundations Track** — DataCamp, *2026*
-* **FAST Competition** — Autonomous Line Follower Robot Participant, *Feb 2026*
+```ini
+[2026-09] CDS / ASAL (Oran, DZ)     :: Spaceborne Edge AI & Remote Sensing Intern
+  task.1 = Multispectral registration, change detection, multi-temporal pipeline
+  task.2 = SWaP-C (Size, Weight, Power, Cost) optimization for orbital compute
+
+[2026-03] ASAL (Algiers, DZ)        :: Embedded AI & Remote Sensing Intern
+  entry  = Selected after 1st Place win (Space Fundamentals & Signal Analysis)
+  focus  = Deep learning, transfer learning, constrained orbital Edge AI
+```
 
 ---
 
-### GitHub Stats
+### `02 // ls -la /dev/projects`
+
+| Node | Subsystem | Runtime / HW | Status |
+| :--- | :--- | :--- | :--- |
+| **`0x01`** | **[embedded-linux-qemu-onnx](https://github.com/KHERROUBI-rami/embedded-linux-qemu-onnx)** `ARC26-P037` | `ARM64` `Linux 6.6.0` `C11` `ONNX` | `PUBLIC` |
+| **`0x02`** | **[remote-sensing](https://github.com/KHERROUBI-rami/remote-sensing)** | `PyTorch` `INT8 QDQ` `Sentinel-2` | `PUBLIC` |
+| **`0x03`** | **Tri-Tiltrotor VTOL UAV** *(Capstone)* | `STM32` `FreeRTOS` `C` `JSBSim` | `PRIVATE` |
+| **`0x04`** | **[rp2350-bidirectional-zerotrust](https://github.com/KHERROUBI-rami/rp2350-bidirectional-zerotrust)** | `RP2350` `C` `HMAC-SHA256` `TRNG` | `PUBLIC` |
+| **`0x05`** | **AI Tree Competition — Track B** | `ConvNeXt KD` `MobileNetV3` `RPi 4` | `BENCH` |
+| **`0x06`** | **[pico-voice-chatbot](https://github.com/KHERROUBI-rami/pico-voice-chatbot)** | `RP2350` `C++` `TFLite Micro` `UDP` | `PUBLIC` |
+| **`0x07`** | **[LINE-FOLLOWER-ROBOT](https://github.com/KHERROUBI-rami/LINE-FOLLOWER-ROBOT)** | `ESP32` `FreeRTOS` `C` `Custom PCB` | `PUBLIC` |
+| **`0x08`** | **[vending-machine](https://github.com/KHERROUBI-rami/vending-machine)** | `Arduino` `C++` `MFRC522` `EEPROM` | `PUBLIC` |
+
+<details>
+<summary><b>▸ [EXPAND] cat /var/log/benchmarks.dump</b></summary>
+
+```diff
++ [0x01] embedded-linux-qemu-onnx (ARC26-P037)
+  - No Yocto/Buildroot: custom Linux 6.6.0 + BusyBox 1.36.1 + Dropbear 2024.85
+  - Char drivers: tile_drv.ko (7,440 B) & frame_drv.ko (41,072 B) -> /dev/tile, /dev/frame
+  - RootFS: ~92.2 MiB / 256 MiB ext4 | Idle: 36 MB RAM, 0 swap, 3 processes
+  - Zero-Python 71 KB C11 CLI (/usr/bin/infer):
+    * EuroSAT INT8 (3.57 MiB): 96.74% Top-1 | 1,471 ms | 171.8 MiB RSS
+    * YOLOv8n INT8 (5.32 MiB): 94.20% F1 vs FP32 | 3,905 ms | 197.2 MiB RSS
+!   Caveat: 10 sequential QEMU AArch64 runs (1 vCPU TCG, 907 MB RAM, Dec 15, 2026) — emulated, not silicon.
+
++ [0x02] remote-sensing (EuroSAT 6-Band CubeSat)
+  - Bands: B2, B3, B4, B8, B11, B12 | MobileNetV3-Large (3.25M params, opset 17)
+  - FP32 ref: 12.40 MB | 97.74% Acc | 5.31 ms
+  - INT8 QDQ:  3.57 MiB (3.74 MB) | 96.74% Acc | 1.40 ms median CPU (3.8x speedup)
+
++ [0x03] Tri-Tiltrotor VTOL UAV (Private Capstone)
+  - 250 Hz FreeRTOS PID + Butterworth gyro LPF + 0°-90° stall-protected conversion corridor
+  - Native libvtol.so coupled to 6-DOF JSBSim aerodynamic model + 3D PyVista telemetry
+
++ [0x04] rp2350-bidirectional-zerotrust
+  - pico_rand TRNG nonces + SEQ/CMD_SEQ anti-replay + ct_memcmp constant-time verify
+  - Hardware pico_sha256 HMAC: ~29.4 us vs ~127.9 us pure C SW (~4.3x speedup)
+  - NiceGUI host verifier & live tampering/replay attack simulator
+
++ [0x05] AI Tree Competition — Track B
+  - ConvNeXt teacher -> MobileNetV3-Large student (4.21M params), Selective Static INT8 (FP32 SE gates)
+  - Raspberry Pi 4 ARM64 (8.73 MB): 95.20% 6-Condition Macro F1 | 151.81 ms mean
+  - Ryzen 7 PRO 5850U (8.73 MB):    91.83% Stacked-Corruption F1 | 7.00 ms median
+
++ [0x06] pico-voice-chatbot
+  - On-device DS-CNN (TFLite Micro, C++) + Butterworth LPF / FFT / MFCC + custom UDP stack
+
++ [0x07] LINE-FOLLOWER-ROBOT (FAST Competition, Feb 2026)
+  - Custom PCB + deterministic FreeRTOS sensor-fusion firmware on ESP32
+
++ [0x08] vending-machine
+  - Non-blocking millis() MFRC522 RFID + I2C LCD + EEPROM persistence + C++ PC mock suite
+```
+
+</details>
+
+---
+
+### `03 // cat /etc/arsenal.toml`
+
+```toml
+[languages]
+core     = ["C", "C++", "Embedded C", "Python", "SQL"]
+lowlevel = ["ARM Assembly", "x86 Assembly", "MATLAB"]
+
+[systems_os]
+kernel   = ["Embedded Linux (Char Drivers)", "ARM64", "QEMU", "BusyBox", "Dropbear"]
+rtos_mcu = ["FreeRTOS", "STM32", "ESP32", "RP2350 (Pico 2 W)", "Raspberry Pi 4"]
+
+[edge_ai_dsp]
+runtime  = ["ONNX Runtime", "Static INT8 (QDQ)", "TinyML / TFLite Micro", "PyTorch"]
+signal   = ["Knowledge Distillation", "Audio DSP (FFT, MFCC)", "Butterworth", "Remote Sensing", "SWaP-C"]
+
+[sec_hw]
+crypto   = ["Hardware SHA-256 / TRNG", "HMAC-SHA256", "Constant-Time Verification"]
+tools    = ["Altium Designer", "EasyEDA", "JSBSim 6-DOF SIL", "CMake", "GDB", "Git/GitHub"]
+```
+
+---
+
+### `04 // cat /proc/credentials`
+
+```diff
++ [AWARD]  2025    :: 1st Place — Competition in Space Fundamentals & Signal Analysis
++ [MEMBER] ACTIVE  :: Student Affiliate Member — Royal Aeronautical Society (RAeS), UK
++ [CERT]   2026-04 :: Advanced AI for Space Applications — ASAL
++ [CERT]   2026    :: GitHub Foundations Track — DataCamp
++ [EVENT]  2026-02 :: FAST Competition — Autonomous Line Follower Robot
+```
+
+---
+
+### `05 // telemetry --live`
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=KHERROUBI-rami&show_icons=true&hide_border=false&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=e6edf3&border_color=1e293b" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KHERROUBI-rami&layout=compact&bg_color=0d1117&title_color=22d3ee&text_color=e6edf3&border_color=1e293b" alt="Top Languages" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=KHERROUBI-rami&show_icons=true&hide_border=false&bg_color=05060a&title_color=ff1744&icon_color=00f0ff&text_color=cbd5e1&border_color=1e293b" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KHERROUBI-rami&layout=compact&bg_color=05060a&title_color=ff1744&text_color=cbd5e1&border_color=1e293b" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=KHERROUBI-rami&background=0d1117&border=1e293b&stroke=22d3ee&ring=22d3ee&fire=22d3ee&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=22d3ee&sideLabels=22d3ee&dates=9ca3af" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=KHERROUBI-rami&background=05060a&border=1e293b&stroke=ff1744&ring=00f0ff&fire=ff1744&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=00f0ff&sideLabels=00f0ff&dates=64748b" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2f3c,100:0d1117&height=90&section=footer" alt="Footer" />
+  <img src="./assets/wired-footer.svg" alt="EOF // SIGNAL_LOCKED" width="100%" />
 </p>
