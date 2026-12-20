@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 606" width="900" height="606">
+  <defs>
+    <pattern id="scanb" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect y="2" width="4" height="1" fill="#000000" fill-opacity="0.28" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Courier New', monospace; }
+  </style>
+  <rect width="900" height="606" fill="#05060a" />
+  <rect x="6" y="6" width="888" height="594" fill="none" stroke="#18202c" stroke-width="1" />
+  <path d="M 6 24 L 6 6 L 24 6" fill="none" stroke="#ff1744" stroke-width="2" />
+  <path d="M 876 594 L 894 594 L 894 576" fill="none" stroke="#00f0ff" stroke-width="2" />
+
+  <text x="28" y="30" font-size="12" font-weight="700" fill="#ff1744">root@wired<tspan fill="#64748b">:~#</tspan> <tspan fill="#e2e8f0">cat /var/log/benchmarks.dump</tspan></text>
+  <line x1="22" y1="40" x2="878" y2="40" stroke="#1a2332" stroke-width="1" />
+
+  <g font-size="11">
+    <text x="28" y="64" fill="#00ff9c" font-weight="700">+ [0x01] embedded-linux-qemu-onnx (ARC26-P037)</text>
+    <text x="42" y="83" fill="#cbd5e1">- No Yocto/Buildroot: Linux 6.6.0 + BusyBox 1.36.1 + Dropbear 2024.85</text>
+    <text x="42" y="102" fill="#cbd5e1">- Drivers: tile_drv.ko (7,440 B) &amp; frame_drv.ko (41,072 B) -&gt; /dev/tile, /dev/frame</text>
+    <text x="42" y="121" fill="#cbd5e1">- RootFS: ~92.2 MiB / 256 MiB ext4 | Idle: 36 MB RAM, 0 swap, 3 processes</text>
+    <text x="42" y="140" fill="#cbd5e1">- Zero-Python 71 KB C11 CLI (/usr/bin/infer):</text>
+    <text x="58" y="159" fill="#00f0ff">* EuroSAT INT8 (3.57 MiB): 96.74% Top-1 | 1,471 ms | 171.8 MiB RSS</text>
+    <text x="58" y="178" fill="#00f0ff">* YOLOv8n INT8 (5.32 MiB): 94.20% F1 vs FP32 | 3,905 ms | 197.2 MiB RSS</text>
+    <text x="42" y="197" fill="#f59e0b">! Caveat: 10 sequential QEMU AArch64 runs (1 vCPU TCG, 907 MB RAM, Dec 15, 2026).</text>
+
+    <line x1="28" y1="210" x2="872" y2="210" stroke="#131b26" stroke-width="1" />
+    <text x="28" y="230" fill="#00ff9c" font-weight="700">+ [0x02] remote-sensing (EuroSAT 6-Band CubeSat)</text>
+    <text x="42" y="249" fill="#cbd5e1">- Bands: B2, B3, B4, B8, B11, B12 | MobileNetV3-Large (3.25M params, opset 17)</text>
+    <text x="42" y="268" fill="#cbd5e1">- FP32: 12.40 MB | 97.74% Acc | 5.31 ms   -&gt;   INT8 QDQ: 3.57 MiB | 96.74% | 1.40 ms (3.8x)</text>
+
+    <line x1="28" y1="281" x2="872" y2="281" stroke="#131b26" stroke-width="1" />
+    <text x="28" y="301" fill="#00ff9c" font-weight="700">+ [0x03] Tri-Tiltrotor VTOL UAV (Private Capstone)</text>
+    <text x="42" y="320" fill="#cbd5e1">- 250 Hz FreeRTOS PID + Butterworth gyro LPF + 0°-90° stall-protected transition</text>
+    <text x="42" y="339" fill="#cbd5e1">- Native libvtol.so coupled to 6-DOF JSBSim model + 3D PyVista telemetry</text>
+
+    <line x1="28" y1="352" x2="872" y2="352" stroke="#131b26" stroke-width="1" />
+    <text x="28" y="372" fill="#00ff9c" font-weight="700">+ [0x04] rp2350-bidirectional-zerotrust</text>
+    <text x="42" y="391" fill="#cbd5e1">- pico_rand TRNG + SEQ/CMD_SEQ anti-replay + ct_memcmp + NiceGUI attack simulator</text>
+    <text x="42" y="410" fill="#cbd5e1">- Hardware pico_sha256 HMAC: ~29.4 us vs ~127.9 us pure C SW (~4.3x speedup)</text>
+
+    <line x1="28" y1="423" x2="872" y2="423" stroke="#131b26" stroke-width="1" />
+    <text x="28" y="443" fill="#00ff9c" font-weight="700">+ [0x05] AI Tree Competition — Track B</text>
+    <text x="42" y="462" fill="#cbd5e1">- ConvNeXt -&gt; MobileNetV3-Large (4.21M), Selective INT8 (FP32 SE gates), 8.73 MB</text>
+    <text x="42" y="481" fill="#00f0ff">- RPi 4 ARM64: 95.20% 6-Condition Macro F1 | 151.81 ms mean</text>
+    <text x="42" y="500" fill="#cbd5e1">- Ryzen 7 PRO 5850U: 91.83% Stacked-Corruption F1 | 7.00 ms median</text>
+
+    <line x1="28" y1="513" x2="872" y2="513" stroke="#131b26" stroke-width="1" />
+    <text x="28" y="533" fill="#00ff9c" font-weight="700">+ [0x06] pico-voice-chatbot  <tspan fill="#64748b">::</tspan>  <tspan fill="#cbd5e1" font-weight="400">DS-CNN (TFLite Micro, C++) + FFT/MFCC + UDP</tspan></text>
+    <text x="28" y="556" fill="#00ff9c" font-weight="700">+ [0x07] LINE-FOLLOWER-ROBOT <tspan fill="#64748b">::</tspan>  <tspan fill="#cbd5e1" font-weight="400">ESP32 + FreeRTOS + Custom PCB (FAST, Feb 2026)</tspan></text>
+    <text x="28" y="579" fill="#00ff9c" font-weight="700">+ [0x08] vending-machine     <tspan fill="#64748b">::</tspan>  <tspan fill="#cbd5e1" font-weight="400">millis() MFRC522 RFID + EEPROM + C++ PC mock</tspan></text>
+  </g>
+  <rect width="900" height="606" fill="url(#scanb)" />
+</svg>
